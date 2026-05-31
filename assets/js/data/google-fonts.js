@@ -1,0 +1,20 @@
+export const GOOGLE_FONTS = [
+  'Press Start 2P', 'Roboto', 'Open Sans', 'Lato', 'Montserrat', 'Poppins',
+  'Inter', 'Noto Sans', 'Raleway', 'Ubuntu', 'Oswald', 'Merriweather',
+  'Playfair Display', 'Fira Sans', 'Source Sans Pro', 'Nunito', 'PT Sans',
+  'Quicksand', 'Work Sans', 'Rubik', 'Mulish', 'Manrope', 'DM Sans',
+  'Lexend', 'Titillium Web', 'Inconsolata', 'Fira Code', 'JetBrains Mono',
+  'Source Code Pro', 'Space Mono', 'Fira Mono', 'Overpass Mono',
+  'Cairo', 'Noto Kufi Arabic', 'Noto Naskh Arabic', 'Amiri', 'Readex Pro',
+  'Almarai', 'Tajawal', 'Markazi Text', 'El Messiri', 'Lemonada',
+  'Changa', 'Lateef', 'Scheherazade New', 'Harmattan', 'Mirza',
+  'Rakkas', 'Katibeh', 'Gulzar', 'Noto Sans Arabic', 'IBM Plex Sans',
+  'Barlow', 'Heebo', 'Assistant', 'Secular One', 'Varela Round',
+  'Saira', 'Prompt', 'Cabin', 'Figtree', 'Plus Jakarta Sans',
+  'Urbanist', 'Outfit', 'Epilogue', 'Be Vietnam Pro', 'Kanit',
+  'Rajdhani', 'Pathway Gothic One', 'Abril Fatface', 'Alegreya',
+  'Bitter', 'Crimson Text', 'DM Serif Display', 'DM Serif Text',
+  'Faustina', 'Fraunces', 'Gothic A1', 'Jost', 'Libre Franklin',
+  'Noticia Text', 'Old Standard TT', 'Proza Libre', 'PT Serif',
+  'Spectral', 'Taviraj', 'Trirong', 'Yeseva One', 'Zilla Slab'
+];

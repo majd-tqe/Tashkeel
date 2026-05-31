@@ -1,0 +1,13 @@
+@media (max-width: 600px) {
+  .processor-wrapper {
+    padding: 1rem;
+  }
+
+  .buttons-row {
+    flex-direction: column;
+  }
+
+  .buttons-row .btn {
+    width: 100%;
+  }
+}
